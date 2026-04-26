@@ -94,7 +94,7 @@ const Footer = () => {
                         © {new Date().getFullYear()} JAD Ferrocements · {COMPANY.legal}
                     </p>
                     <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-zinc-600">
-                        Mumbai · Maharashtra · India
+                        Original photography from JAD Ferrocements · Mumbai · India
                     </p>
                 </div>
             </div>

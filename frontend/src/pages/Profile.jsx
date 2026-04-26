@@ -1,7 +1,7 @@
 import SectionHeader from "@/components/SectionHeader";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
-import { COMPANY } from "@/data/content";
+import { COMPANY, IMG } from "@/data/content";
 
 const milestones = [
     { y: "1984", t: "First Ferrocement plates", d: "Shri J. A. Desai develops Ferrocement plates as alternatives to steel plates, primarily for water storage tanks." },
@@ -33,9 +33,9 @@ const Profile = () => {
                     <div className="lg:col-span-5 lg:border-l border-white/15 lg:pl-10">
                         <div className="aspect-[4/5] bg-zinc-800 overflow-hidden">
                             <img
-                                src="https://images.pexels.com/photos/7580763/pexels-photo-7580763.jpeg"
-                                alt="Founder portrait"
-                                className="w-full h-full object-cover grayscale"
+                                src={IMG.founder}
+                                alt="Shri J. A. Desai — Founder, JAD Ferrocements"
+                                className="w-full h-full object-cover object-top"
                             />
                         </div>
                     </div>
