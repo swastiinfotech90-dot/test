@@ -1,0 +1,145 @@
+{
+  "project_name": "JAD Ferrocements Redesign",
+  "theme": "LIGHT",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "design_philosophy": "A modern, premium, professional engineering aesthetic. The design embraces a 'Structural/Industrial' twist on Swiss design, emphasizing authority, material truth, and clarity. Avoids all generic gradients (especially purple/teal). Uses an exposed grid system to reflect structural engineering, pairing stark monochrome foundations with a single, sharp industrial accent color (Rust/Safety Orange). The feeling is solid, technical, and trustworthy, fitting for a company with 25+ years of experience in Ferrocement technology.",
+  "typography": {
+    "fonts": {
+      "heading": "Space Grotesk",
+      "body": "IBM Plex Sans",
+      "mono": "IBM Plex Mono"
+    },
+    "rules": {
+      "h1": "text-5xl md:text-6xl+ tracking-tighter font-bold text-zinc-950",
+      "h2": "text-3xl md:text-5xl tracking-tight font-bold text-zinc-950",
+      "h3": "text-xl md:text-2xl tracking-tight font-semibold text-zinc-900",
+      "body": "text-base md:text-lg leading-relaxed text-zinc-700",
+      "overline": "text-xs md:text-sm uppercase tracking-[0.2em] font-mono text-zinc-500",
+      "guidelines": [
+        "Never use Inter or Roboto for headings.",
+        "Use IBM Plex Mono for technical specs, stats, and small labels to enhance the engineering feel.",
+        "Ensure high contrast: text must be easily readable against backgrounds (APCA compliant)."
+      ]
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#FFFFFF",
+      "surface_light": "#F4F4F5",
+      "surface_dark": "#09090B",
+      "text_primary": "#09090B",
+      "text_secondary": "#52525B",
+      "text_inverse": "#FAFAFA",
+      "accent": "#C2410C",
+      "border": "#E4E4E7",
+      "border_dark": "#27272A"
+    },
+    "guidelines": [
+      "Monochrome foundation: 90% of the UI relies on structural greys (Zinc scale) and stark white.",
+      "Accent color (#C2410C - Industrial Rust) is used sparingly for primary CTAs, active states, and key data points.",
+      "No full-screen or decorative gradients. Use flat colors or subtle noise textures.",
+      "Dark sections (like Footer or Stats bar) must use #09090B (Zinc 950) to create a heavy structural anchor for the page."
+    ]
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "Tailwind standard (p-4, p-8, p-12, p-24, p-32)",
+    "container_padding": "px-4 md:px-8 lg:px-12",
+    "section_spacing": "py-24 md:py-32",
+    "surface_strategy": "Grid Borders (The 'Technical' Look). Expose the skeleton of the UI. Use border-collapse and visible grid lines (border-border) for data-heavy sections like Applications and Services.",
+    "grids": {
+      "services": "Bento Grid Mode B (Dense/Data-Heavy) - grid-cols-1 md:grid-cols-2 lg:grid-cols-4 with gap-1 or tight borders to feel like an engineering blueprint.",
+      "applications": "Strict list or masonry grid emphasizing clarity. 24 numbered use cases.",
+      "why_ferrocement": "Side-by-side comparison tables (Ferrocement vs RCC vs Steel) with stark 1px borders."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-accent hover:bg-accent/90 text-white rounded-none px-6 py-3 font-semibold transition-colors",
+      "secondary": "bg-transparent border border-text_primary text-text_primary hover:bg-surface_light rounded-none px-6 py-3 font-semibold transition-colors"
+    },
+    "cards": {
+      "style": "Flat, 1px solid border (border-border), zero shadow. Sharp edges (rounded-none or max rounded-sm). Hover state adds subtle -translate-y-1 and darkens border, not shadow."
+    },
+    "navigation": {
+      "style": "Solid background (bg-white) with a hard bottom 1px border. Do not use glassmorphism to keep the industrial, grounded feel. Links must use font-mono for a technical touch."
+    },
+    "forms": {
+      "style": "Shadcn UI base, heavily customized. Square corners (rounded-none), thick 1px or 2px borders on focus. Focus ring should be the accent color (#C2410C)."
+    }
+  },
+  "motion": {
+    "philosophy": "Heavy, deliberate, momentum-based.",
+    "scroll": "Lenis smooth scrolling (mandatory for premium feel).",
+    "animations": [
+      "Fade in with subtle upward translation (y: 20 -> 0) for sections.",
+      "Staggered entrance for the Services/Products grid items.",
+      "No bouncy spring animations; use ease-out or linear transitions."
+    ]
+  },
+  "media": {
+    "guidelines": [
+      "Use high-contrast, structural, and architectural photography.",
+      "Never use placeholder image URLs. Rely strictly on the provided image list.",
+      "Overlay text on images MUST use a gradient overlay (e.g., bg-gradient-to-r from-black/80 to-transparent) to ensure APCA contrast, rather than a flat dimming blanket."
+    ],
+    "image_urls": {
+      "hero_background": {
+        "url": "https://images.pexels.com/photos/8773899/pexels-photo-8773899.jpeg",
+        "description": "Modern concrete spiral building structure on an overcast day, perfect for a premium structural engineering hero section."
+      },
+      "founder_portrait": {
+        "url": "https://images.pexels.com/photos/7580763/pexels-photo-7580763.jpeg",
+        "description": "Professional Indian businessman in a blue suit standing by an office window holding documents, thoughtful expression. Use for Shri J.A. Desai."
+      },
+      "service_water_tanks": {
+        "url": "https://images.unsplash.com/photo-1759329176870-9f0cd6e637b6",
+        "description": "Three large water tanks illuminated at night."
+      },
+      "service_bridges": {
+        "url": "https://images.pexels.com/photos/11701519/pexels-photo-11701519.jpeg",
+        "description": "Aerial shot of an urban bridge construction site with machinery."
+      },
+      "service_swimming_pools": {
+        "url": "https://images.pexels.com/photos/20705880/pexels-photo-20705880.jpeg",
+        "description": "Spacious indoor swimming pool with beautiful blue tile design."
+      },
+      "service_marine": {
+        "url": "https://images.pexels.com/photos/35709783/pexels-photo-35709783.jpeg",
+        "description": "Mumbai skyline and Arabian Sea."
+      },
+      "service_highrise": {
+        "url": "https://images.unsplash.com/photo-1573132223210-d65883b944aa",
+        "description": "High-rise buildings during daytime."
+      },
+      "texture_raw_concrete": {
+        "url": "https://images.unsplash.com/photo-1584184200374-73d7f6c6a175",
+        "description": "Gray and brown concrete wall, useful for section dividers or the 'Repairs/Rehabilitation' service."
+      },
+      "abstract_mesh_pattern": {
+        "url": "https://images.unsplash.com/photo-1603348708701-9ef0c4f773da",
+        "description": "White and gray abstract painting resembling raw concrete textures."
+      },
+      "mumbai_skyline_divider": {
+        "url": "https://images.pexels.com/photos/30471067/pexels-photo-30471067.jpeg",
+        "description": "Calm sea with a distant view of Mumbai's modern skyline."
+      },
+      "general_construction": {
+        "url": "https://images.unsplash.com/photo-1610018924075-558aa6b0d7a9",
+        "description": "Gray concrete building under blue sky. Can be used for applications or generic engineering thumbnails."
+      }
+    }
+  },
+  "testing": {
+    "attributes": "All interactive and key informational elements MUST include a data-testid attribute (e.g., data-testid='contact-form-submit-button')."
+  },
+  "instructions_to_main_agent": [
+    "Strictly follow the color palette and typography choices. Do not default to Inter or standard Tailwind blue.",
+    "Implement the 'Grid Borders' surface strategy. The design should feel structural and exposed, like an architectural blueprint.",
+    "Use pure HTML + Tailwind for structural layouts, reserving Shadcn UI exclusively for complex interactive components like the Enquiry form.",
+    "Ensure the application works seamlessly as a multi-page React Router site.",
+    "For the 'Why Ferrocement' section, use a stark comparison table with solid 1px borders, highlighting Ferrocement's advantages in the accent color.",
+    "Include all 20+ services and 24 numbered applications as specified in the problem statement.",
+    "Apply data-testid to navigation links, form inputs, buttons, and major section wrappers.",
+    "Integrate Lenis for smooth scrolling to give the site a heavy, premium, momentum-based feel."
+  ]
+}
